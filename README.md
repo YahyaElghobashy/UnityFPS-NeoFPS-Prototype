@@ -9,7 +9,7 @@
 
 **A production-grade first-person shooter prototype built with Unity and the NeoFPS framework**
 
-*Created: September 26, 2025*
+_Created: September 26, 2025_
 
 [🎮 Demo](#-demo) • [🚀 Features](#-features) • [🛠️ Installation](#️-installation) • [📖 Documentation](#-documentation)
 
@@ -26,6 +26,7 @@ The project showcases a complete game pipeline from main menu navigation to char
 ## 🎮 **Demo**
 
 ### **Game Flow**
+
 ```
 Main Menu → Character Selection → Parkour Level → Victory Screen
      ↓              ↓                  ↓              ↓
@@ -33,6 +34,7 @@ Menu System    Character Setup    FPS Gameplay    Win Condition
 ```
 
 ### **Key Gameplay Elements**
+
 - **First-Person Movement**: Smooth, responsive character control with parkour mechanics
 - **Advanced Camera System**: Professional-grade first-person camera with effects
 - **Interactive UI**: Polished menu systems with animations and transitions
@@ -41,24 +43,28 @@ Menu System    Character Setup    FPS Gameplay    Win Condition
 ## 🚀 **Features**
 
 ### **🎯 Core Gameplay**
+
 - ✅ **Professional FPS Framework**: Built on NeoFPS - industry-standard toolkit
 - ✅ **Motion Graph System**: Visual finite state machine for complex movement
 - ✅ **Advanced Camera Controls**: Layered effects, FOV controls, and smooth transitions
 - ✅ **Modular Architecture**: Component-based systems for scalability
 
 ### **🎨 User Interface**
+
 - ✅ **Main Menu System**: Professional menu with scene navigation
 - ✅ **Character Selection**: Interactive character choosing interface
 - ✅ **Pause System**: ESC-key toggle with time scaling
 - ✅ **Victory Screen**: Trigger-based win condition display
 
 ### **⚙️ Technical Systems**
+
 - ✅ **Save/Load System**: Complete game state persistence
 - ✅ **Audio Management**: Multi-layered audio with volume controls
 - ✅ **Input System**: Customizable key bindings and gamepad support
 - ✅ **Post-Processing**: Visual effects and rendering enhancements
 
 ### **🎮 Player Configuration**
+
 - ✅ **Movement Controls**: WASD + mouse look (fully customizable)
 - ✅ **Visual Settings**: Crosshair customization, head bob, FOV
 - ✅ **Gameplay Options**: Auto-reload, weapon switching preferences
@@ -66,6 +72,7 @@ Menu System    Character Setup    FPS Gameplay    Win Condition
 ## 🛠️ **Installation**
 
 ### **Prerequisites**
+
 - Unity 2020.3.19f1 LTS or later
 - Git for version control
 - Windows 10/11 (primary target platform)
@@ -73,17 +80,20 @@ Menu System    Character Setup    FPS Gameplay    Win Condition
 ### **Setup Instructions**
 
 1. **Clone the Repository**
+
    ```bash
    git clone https://github.com/[your-username]/UnityFPS-NEOfps-Prototype.git
    cd UnityFPS-NEOfps-Prototype
    ```
 
 2. **Open in Unity**
+
    - Launch Unity Hub
    - Click "Open" and select the project folder
    - Unity will automatically import all dependencies
 
 3. **Configure Build Settings**
+
    - Go to `File > Build Settings`
    - Ensure scenes are added in correct order:
      - `mainmenu.unity` (Index 0)
@@ -119,17 +129,20 @@ UnityFPS-NEOfps-check/
 ## 🎯 **Technical Architecture**
 
 ### **Framework Integration**
+
 - **NeoFPS Core**: Professional FPS toolkit with 1900+ lines of framework code
 - **Motion Graphs**: Visual state machine for character movement
 - **Modular Weapons**: Component-based firearm system
 - **Save System**: Complete game state persistence
 
 ### **Custom Implementation**
+
 - **MenuController.cs**: Main menu navigation and scene management
 - **PauseMenuController.cs**: In-game pause functionality with time scaling
 - **Win.cs**: Victory condition trigger system
 
 ### **Dependencies**
+
 - Unity Post-Processing Stack v2 (3.2.0)
 - TextMeshPro (3.0.6)
 - Unity Timeline (1.4.8)
@@ -137,18 +150,18 @@ UnityFPS-NEOfps-check/
 
 ## 🎮 **Controls**
 
-| Action | Key Binding |
-|--------|-------------|
-| Move Forward | W |
-| Move Backward | S |
-| Strafe Left | A |
-| Strafe Right | D |
-| Jump | Space |
-| Run | Left Shift |
-| Pause Menu | Escape |
-| Mouse Look | Mouse Movement |
+| Action        | Key Binding    |
+| ------------- | -------------- |
+| Move Forward  | W              |
+| Move Backward | S              |
+| Strafe Left   | A              |
+| Strafe Right  | D              |
+| Jump          | Space          |
+| Run           | Left Shift     |
+| Pause Menu    | Escape         |
+| Mouse Look    | Mouse Movement |
 
-*All controls are fully customizable through the in-game settings.*
+_All controls are fully customizable through the in-game settings._
 
 ## 📊 **Performance Specifications**
 
@@ -161,12 +174,14 @@ UnityFPS-NEOfps-check/
 ## 🔧 **Development**
 
 ### **Adding New Features**
+
 1. Follow NeoFPS documentation for framework-specific implementations
 2. Use the Motion Graph system for character movement modifications
 3. Implement new UI elements in the `ui/` folder structure
 4. Test thoroughly in both Editor and Build modes
 
 ### **Best Practices**
+
 - Maintain modular architecture using NeoFPS components
 - Follow Unity naming conventions
 - Use assembly definitions for code organization
@@ -175,11 +190,13 @@ UnityFPS-NEOfps-check/
 ## 📖 **Documentation**
 
 ### **External Resources**
+
 - [NeoFPS Official Documentation](https://docs.neofps.com)
 - [Unity 2020.3 LTS Documentation](https://docs.unity3d.com/2020.3/Documentation/Manual/)
 - [NeoFPS Community Discord](https://discord.neofps.com)
 
 ### **Learning Resources**
+
 - NeoFPS includes comprehensive sample scenes
 - Built-in tutorial systems and documentation
 - Active community support and examples
@@ -209,6 +226,7 @@ This project is created for educational purposes as part of an Advanced Computer
 **Focus**: Professional FPS game development with industry-standard frameworks
 
 This project demonstrates mastery of:
+
 - Advanced Unity development techniques
 - Professional game framework integration
 - UI/UX design and implementation
@@ -220,6 +238,6 @@ This project demonstrates mastery of:
 
 **Built with ❤️ using Unity and NeoFPS**
 
-*For questions or support, please open an issue or contact the development team.*
+_For questions or support, please open an issue or contact the development team._
 
 </div>
